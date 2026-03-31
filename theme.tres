@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://dwcgrjiunpfck"]
+
+[ext_resource type="FontFile" uid="uid://eiquh0cylqsp" path="res://fusion_pixel_10px.ttf" id="1_cjfk0"]
+
+[resource]
+Button/fonts/font = ExtResource("1_cjfk0")
+Label/fonts/font = ExtResource("1_cjfk0")

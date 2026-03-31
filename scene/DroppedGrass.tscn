@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b8qvrdqcom1e"]
+
+[ext_resource type="Texture2D" uid="uid://cq7hrmvfcu88t" path="res://res/drop_grass.png" id="1_8nd0v"]
+[ext_resource type="Script" uid="uid://bikdijideqdx1" path="res://script/dropped_grass.gd" id="1_ldlbk"]
+[ext_resource type="PackedScene" uid="uid://c7g112ktgfoxk" path="res://scene/drop_coin.tscn" id="2_mu3we"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_04y7u"]
+size = Vector2(120, 120)
+
+[node name="DroppedGrass" type="Area2D" unique_id=1058057519 groups=["dropped_grass"]]
+script = ExtResource("1_ldlbk")
+pop_scene = ExtResource("2_mu3we")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=950772167]
+position = Vector2(60, 60)
+scale = Vector2(7.5, 7.5)
+texture = ExtResource("1_8nd0v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1504880177]
+position = Vector2(60, 60)
+shape = SubResource("RectangleShape2D_04y7u")
